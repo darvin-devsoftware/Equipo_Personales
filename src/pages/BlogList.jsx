@@ -49,15 +49,15 @@ export default function BlogList() {
             <li>
               <div className="flex items-center">
                 <span className="material-symbols-outlined text-[16px] mx-1">chevron_right</span>
-                <span className="text-on-surface font-medium">Blog</span>
+                <span className="text-on-surface font-medium">Blogs</span>
               </div>
             </li>
           </ol>
         </nav>
         
-        <h1 className="font-headline text-display-md md:text-display-lg font-bold text-on-background tracking-tight uppercase">Inteligencia Táctica</h1>
+        <h1 className="font-headline text-display-md md:text-display-lg font-bold text-on-background tracking-tight uppercase">Nuestro Blog</h1>
         <p className="font-body text-on-surface-variant text-lg mt-4 max-w-2xl">
-          Reportes de campo, guías de equipamiento y análisis estratégico. Mantente informado con las últimas tácticas y tecnología operativa.
+          Guías de equipamiento, novedades tácticas y análisis profundo. Mantente un paso adelante con lo último en tecnología operativa.
         </p>
       </div>
 
@@ -104,7 +104,7 @@ export default function BlogList() {
                 {post.summary}
               </p>
               <Link to={`/blog/${post.id}`} className="mt-auto inline-flex items-center gap-1 font-label text-xs uppercase tracking-widest text-[#49663c] font-bold hover:text-primary transition-colors">
-                Leer Reporte <span className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+                Leer más <span className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
               </Link>
             </div>
           </article>

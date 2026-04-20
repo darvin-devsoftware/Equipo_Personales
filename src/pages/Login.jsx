@@ -9,9 +9,12 @@ export default function Login() {
   const handleLogin = (e) => {
     e.preventDefault();
     // Lógica Mock: Si el correo tiene 'admin', va al admin dashboard.
+    localStorage.setItem('vanguard_logged_in', 'true');
     if (email.toLowerCase().includes('admin')) {
+      localStorage.setItem('vanguard_role', 'admin');
       navigate('/dashboard/admin');
     } else {
+      localStorage.setItem('vanguard_role', 'cliente');
       navigate('/dashboard/cliente');
     }
   };

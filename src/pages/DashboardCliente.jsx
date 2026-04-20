@@ -1,7 +1,15 @@
 import React from 'react';
-import { NavLink, Link, Outlet } from 'react-router-dom';
+import { NavLink, Link, Outlet, useNavigate } from 'react-router-dom';
 
 export default function DashboardCliente() {
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    localStorage.removeItem('vanguard_logged_in');
+    localStorage.removeItem('vanguard_role');
+    navigate('/');
+  };
+
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen pt-24 pb-12">
       <div className="max-w-[1200px] mx-auto px-4 md:px-8">
@@ -11,15 +19,15 @@ export default function DashboardCliente() {
           <div>
             <div className="flex items-center gap-2 mb-2">
               <span className="w-2 h-2 rounded-full bg-[#afd09d] animate-pulse"></span>
-              <span className="font-label text-[10px] uppercase tracking-[0.2em] font-bold text-primary">Operador Activo</span>
+              <span className="font-label text-[10px] uppercase tracking-[0.2em] font-bold text-primary">Sesión Activa</span>
             </div>
             <h1 className="font-headline text-3xl md:text-5xl font-black tracking-tight text-on-surface uppercase">
-              Centro de <span className="text-primary">Mando</span>
+              Mi <span className="text-primary">Cuenta</span>
             </h1>
           </div>
-          <Link to="/login" className="inline-flex items-center gap-2 px-4 py-2 border border-outline-variant/30 text-on-surface hover:text-[#c44545] hover:border-[#c44545]/50 transition-colors font-label font-bold uppercase tracking-widest text-xs rounded-md">
+          <button onClick={handleLogout} className="inline-flex items-center gap-2 px-4 py-2 border border-outline-variant/30 text-on-surface hover:text-[#c44545] hover:border-[#c44545]/50 transition-colors font-label font-bold uppercase tracking-widest text-xs rounded-md">
             Desconectar <span className="material-symbols-outlined text-[16px]">logout</span>
-          </Link>
+          </button>
         </header>
 
         <div className="flex flex-col lg:flex-row gap-8">
@@ -60,15 +68,15 @@ export default function DashboardCliente() {
               </NavLink>
               <NavLink to="/dashboard/cliente/pedidos" className={({isActive}) => `flex items-center gap-3 p-4 font-headline text-sm font-bold uppercase tracking-wider border-l-4 transition-colors ${isActive ? 'bg-surface-container text-primary border-primary' : 'text-on-surface-variant hover:bg-surface-container hover:text-on-surface border-transparent'}`}>
                 <span className="material-symbols-outlined text-lg">inventory_2</span>
-                Mis Suministros
+                Mis Pedidos
               </NavLink>
               <NavLink to="/dashboard/cliente/guardado" className={({isActive}) => `flex items-center gap-3 p-4 font-headline text-sm font-bold uppercase tracking-wider border-l-4 transition-colors ${isActive ? 'bg-surface-container text-primary border-primary' : 'text-on-surface-variant hover:bg-surface-container hover:text-on-surface border-transparent'}`}>
                 <span className="material-symbols-outlined text-lg">favorite</span>
-                Arsenal Guardado
+                Favoritos
               </NavLink>
               <NavLink to="/dashboard/cliente/perfil" className={({isActive}) => `flex items-center gap-3 p-4 font-headline text-sm font-bold uppercase tracking-wider border-l-4 transition-colors ${isActive ? 'bg-surface-container text-primary border-primary' : 'text-on-surface-variant hover:bg-surface-container hover:text-on-surface border-transparent'}`}>
                 <span className="material-symbols-outlined text-lg">settings</span>
-                Parámetros
+                Ajustes
               </NavLink>
             </nav>
           </aside>

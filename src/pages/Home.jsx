@@ -53,13 +53,13 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 w-full sm:w-auto">
             <Link to="/catalogo" className="group relative inline-flex items-center justify-center bg-primary text-black px-10 py-5 font-headline text-sm font-black uppercase tracking-widest overflow-hidden transition-all hover:bg-white hover:shadow-[0_0_30px_rgba(175,208,157,0.5)]">
               <span className="relative z-10 flex items-center gap-2">
-                Movilizar Despliegue
+                Explorar Catálogo
                 <span className="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
               </span>
             </Link>
             
-            <Link to="/catalogo?categoria=outdoor" className="inline-flex items-center justify-center bg-transparent border border-white/30 text-white px-10 py-5 font-headline text-sm font-bold uppercase tracking-widest hover:border-white hover:bg-white/5 transition-all backdrop-blur-sm">
-              Ver Inteligencia
+            <Link to="/blog" className="inline-flex items-center justify-center bg-transparent border border-white/30 text-white px-10 py-5 font-headline text-sm font-bold uppercase tracking-widest hover:border-white hover:bg-white/5 transition-all backdrop-blur-sm">
+              Ver Blogs
             </Link>
           </div>
         </div>
@@ -164,9 +164,9 @@ export default function Home() {
               <span className="inline-block self-start p-3 rounded-full bg-white/10 backdrop-blur-md text-white mb-4 shadow-[0_0_15px_rgba(255,255,255,0.1)] border border-white/20">
                 <span className="material-symbols-outlined block">explore</span>
               </span>
-              <h3 className="font-headline text-3xl font-black text-white tracking-widest uppercase mb-2">Outdoor & Tactical</h3>
-              <p className="font-body text-white/80 max-w-sm mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100">Equipamiento diseñado para soportar las condiciones climáticas y terrestres más hostiles del planeta.</p>
-              <span className="font-label text-xs uppercase tracking-widest text-[#afd09d] opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-200">Explorar Línea →</span>
+              <h3 className="font-headline text-3xl font-black text-white tracking-widest uppercase mb-2">Outdoor & Táctico</h3>
+              <p className="font-body text-white/80 max-w-sm mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100">Equipamiento diseñado para soportar las condiciones climáticas y terrestres más exigentes.</p>
+              <span className="font-label text-xs uppercase tracking-widest text-[#afd09d] opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-200">Ver Colección →</span>
             </div>
           </Link>
 
@@ -352,11 +352,11 @@ export default function Home() {
                 <span className="font-label text-xs uppercase tracking-[0.2em] font-bold text-on-surface-variant">Inteligencia</span>
               </div>
               <h2 className="font-headline text-4xl md:text-5xl font-black text-on-surface tracking-tighter uppercase leading-none">
-                Blog <span className="text-primary hover:text-primary-container transition-colors">Operativo</span>
+                Nuestro <span className="text-primary hover:text-primary-container transition-colors">Blog</span>
               </h2>
             </div>
             <Link to="/blog" className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-outline-variant/30 hover:border-primary text-on-surface hover:text-primary transition-all rounded-full group font-label text-sm uppercase tracking-wider font-bold shadow-sm self-start md:self-auto">
-              Ver Archivo Completo
+              Ver Todo el Blog
               <span className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
             </Link>
           </div>

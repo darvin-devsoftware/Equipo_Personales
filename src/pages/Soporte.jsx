@@ -115,10 +115,10 @@ export default function Soporte() {
         <div className="max-w-md mx-auto lg:mx-0 w-full relative">
           <div className="mb-12">
             <h3 className="font-headline text-3xl font-bold text-white mb-3 uppercase tracking-wider flex items-center gap-3">
-              <span className="material-symbols-outlined text-[#afd09d] text-4xl">headphones</span> Comms
+              <span className="material-symbols-outlined text-[#afd09d] text-4xl">headphones</span> Contáctanos
             </h3>
             <p className="font-body text-stone-400 text-sm leading-relaxed">
-              Establezca contacto directo con el Cuartel General. Nuestras líneas operan encriptadas garantizando absoluta confidencialidad en requerimientos tácticos mayores.
+              Estamos aquí para asistirte. Puedes contactarnos a través de nuestros canales oficiales para cualquier consulta técnica o administrativa.
             </p>
           </div>
 
@@ -129,7 +129,7 @@ export default function Soporte() {
                 <span className="material-symbols-outlined text-xl">satellite_alt</span>
               </div>
               <div>
-                <h4 className="font-headline text-xs font-bold text-white uppercase tracking-[0.1em] mb-1">Coordenadas Base</h4>
+                <h4 className="font-headline text-xs font-bold text-white uppercase tracking-[0.1em] mb-1">Nuestra Ubicación</h4>
                 <p className="font-body text-sm text-stone-400">Sector Industrial Alpha<br/>450 Avenida Táctica, ZC 10001</p>
               </div>
             </div>
@@ -140,9 +140,9 @@ export default function Soporte() {
                 <span className="material-symbols-outlined text-xl">settings_phone</span>
               </div>
               <div>
-                <h4 className="font-headline text-xs font-bold text-white uppercase tracking-[0.1em] mb-1">Frecuencia Directa</h4>
+                <h4 className="font-headline text-xs font-bold text-white uppercase tracking-[0.1em] mb-1">Atención Directa</h4>
                 <p className="font-body text-sm text-stone-400">
-                  Urgencias 24/7 (Cuentas Verificadas)<br/>
+                  Soporte 24/7 (Cuentas Verificadas)<br/>
                   <span className="text-[#afd09d]">+1 (555) 890-1234</span>
                 </p>
               </div>
@@ -152,15 +152,15 @@ export default function Soporte() {
           {/* Secure Transmission Box */}
           <div className="relative">
              <div className="absolute -left-4 top-4 bottom-4 w-1 bg-[#afd09d] rounded-r opacity-50"></div>
-             <form className="space-y-4 pl-4" onSubmit={(e) => e.preventDefault()}>
-               <h4 className="font-headline text-sm font-bold text-white uppercase tracking-widest mb-4">Transmisión Clasificada</h4>
-               <input className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm text-white focus:border-[#afd09d] focus:bg-black/50 transition-all outline-none" placeholder="Su Canal (Correo)" type="email" />
-               <textarea className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm text-white focus:border-[#afd09d] focus:bg-black/50 transition-all outline-none resize-none h-24" placeholder="Reporte de situación..."></textarea>
-               <button className="text-xs font-headline font-bold uppercase tracking-[0.2em] text-[#afd09d] flex items-center gap-2 hover:text-white transition-colors" type="submit">
-                 Despachar Mensaje
-                 <span className="material-symbols-outlined text-sm">east</span>
-               </button>
-             </form>
+              <form className="space-y-4 pl-4" onSubmit={(e) => e.preventDefault()}>
+                <h4 className="font-headline text-sm font-bold text-white uppercase tracking-widest mb-4">Mensaje Directo</h4>
+                <input className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm text-white focus:border-[#afd09d] focus:bg-black/50 transition-all outline-none" placeholder="Tu correo electrónico" type="email" />
+                <textarea className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm text-white focus:border-[#afd09d] focus:bg-black/50 transition-all outline-none resize-none h-24" placeholder="Escribe tu mensaje aquí..."></textarea>
+                <button className="text-xs font-headline font-bold uppercase tracking-[0.2em] text-[#afd09d] flex items-center gap-2 hover:text-white transition-colors" type="submit">
+                  Enviar Mensaje
+                  <span className="material-symbols-outlined text-sm">east</span>
+                </button>
+              </form>
           </div>
 
         </div>

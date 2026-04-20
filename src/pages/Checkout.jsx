@@ -26,7 +26,9 @@ export default function Checkout() {
       confirmButtonColor: '#2F4A23',
     }).then((result) => {
       if (result.isConfirmed) {
-        navigate('/');
+        localStorage.setItem('vanguard_logged_in', 'true');
+        localStorage.setItem('vanguard_role', 'cliente');
+        navigate('/dashboard/cliente');
       }
     });
   };
